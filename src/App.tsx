@@ -239,7 +239,7 @@ function SayKventuresLogoA({ scale = 1, className = '' }) {
     return (
       <img
         src={LOGO_ASSETS.logoA}
-        alt="SayKventures: Sayantipikong Pagpapaunlad ng Kasanayan sa Sikolohiya ng Pakikitungo sa Panahon ng Panganib"
+        alt="SayKventures: Sayantipikong Pagpapaunlad ng Kasanayan sa Sikolohiya ng Pakikitungo sa Panahon ng Sakuna"
         style={{ width: 320 * scale }}
         className={`max-w-full h-auto object-contain rounded-2xl ${className}`}
       />
@@ -260,7 +260,7 @@ function SayKventuresLogoA({ scale = 1, className = '' }) {
         <br />
         Kasanayan sa Sikolohiya ng Pakikitungo
         <br />
-        sa Panahon ng Panganib
+        sa Panahon ng Sakuna
       </p>
     </div>
   );
@@ -3086,7 +3086,7 @@ function SayKventuresApp() {
     const triggersCount = actionLog.filter((a) => a.isTrigger).length;
     const stationObj = LINK_STATIONS.find((s) => s.id === selectedLinkStation);
     return [
-      'SAYKVENTURES: Sayantipikong Pagpapaunlad ng Kasanayan sa Sikolohiya ng Pakikitungo sa Panahon ng Panganib',
+      'SAYKVENTURES: Sayantipikong Pagpapaunlad ng Kasanayan sa Sikolohiya ng Pakikitungo sa Panahon ng Sakuna',
       '========================================================================',
       `Trainee: ${traineeName || 'Campus Personnel Participant'}`,
       `Campus Role: ${selectedRole.title}`,
@@ -3180,7 +3180,7 @@ function SayKventuresApp() {
               </div>
               <p className="text-xs sm:text-sm text-stone-500 leading-relaxed">
                 {language === 'taglish'
-                  ? 'Sayantipikong Pagpapaunlad ng Kasanayan sa Sikolohiya ng Pakikitungo sa Panahon ng Panganib'
+                  ? 'Sayantipikong Pagpapaunlad ng Kasanayan sa Sikolohiya ng Pakikitungo sa Panahon ng Sakuna'
                   : 'Campus Psychological First Aid Learning & Disaster Response Simulator'}
               </p>
 
