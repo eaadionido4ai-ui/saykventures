@@ -20,7 +20,7 @@ const noDash = (where) => ok(!/[\u2013\u2014]/.test(d.body.textContent), 'no em 
   ok(Array.from(d.images).some((i) => /img\/logo-/.test(i.getAttribute('src') || '')), 'real logo images used on the splash');
   await sleep(6200);
   ok(find('Start Earthquake Drill').length === 1, 'main screen ready');
-  ok(text().includes('Practice Mental Wellness-Centered Campus Response'), 'new tagline on the home screen');
+  ok(text().includes('Learning and Practice for Mental Wellness-Centered Campus Response'), 'new tagline on the home screen');
   ['Covered Court Evacuation', 'Main Gate & Gym Shelter', 'Open Assembly Field'].forEach((s) => ok(text().includes(s), 'scenario subtitle: ' + s));
   noDash('main screen');
   await click('Start Earthquake Drill', 800);

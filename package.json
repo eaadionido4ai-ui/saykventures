@@ -1,7 +1,7 @@
 {
   "name": "saykventures",
   "version": "1.0.0",
-  "description": "SayKventures: Practice Mental Wellness-Centered Campus Response (Gemini version).",
+  "description": "SayKventures: Learning and Practice for Mental Wellness-Centered Campus Response (Gemini version).",
   "scripts": {
     "build": "node build.mjs",
     "test": "node tests/smoke.cjs"
