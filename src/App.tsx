@@ -3181,7 +3181,7 @@ function SayKventuresApp() {
               <p className="text-xs sm:text-sm text-stone-500 leading-relaxed">
                 {language === 'taglish'
                   ? 'Sayantipikong Pagpapaunlad ng Kasanayan sa Sikolohiya ng Pakikitungo sa Panahon ng Sakuna'
-                  : 'Campus Psychological First Aid Learning & Disaster Response Simulator'}
+                  : 'Practice Mental Wellness-Centered Campus Response'}
               </p>
 
               {/* Calm Dual Hub Switcher: Learn PFA vs. Train Scenarios */}

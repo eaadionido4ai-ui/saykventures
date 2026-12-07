@@ -19,8 +19,8 @@ const html = `<!DOCTYPE html>
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>SayKventures: Campus PFA Simulator</title>
-<meta name="description" content="SayKventures: psychological first aid training simulator for campus staff.">
+<title>SayKventures: Practice Mental Wellness-Centered Campus Response</title>
+<meta name="description" content="SayKventures: Practice Mental Wellness-Centered Campus Response. Built on psychological first aid principles.">
 <link rel="icon" href="img/logo-icon.png">
 <style>${css}</style>
 </head>

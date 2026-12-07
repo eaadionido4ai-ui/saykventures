@@ -1,7 +1,7 @@
 {
   "name": "saykventures",
   "version": "1.0.0",
-  "description": "SayKventures: psychological first aid training simulator for campus staff (Gemini version).",
+  "description": "SayKventures: Practice Mental Wellness-Centered Campus Response (Gemini version).",
   "scripts": {
     "build": "node build.mjs",
     "test": "node tests/smoke.cjs"

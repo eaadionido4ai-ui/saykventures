@@ -1,6 +1,6 @@
-# SayKventures: Campus PFA Simulator
+# SayKventures
 
-The original SayKventures game, first built in Gemini: a psychological first aid (PFA) training simulator for campus staff, with three scenarios (earthquake, super typhoon, campus fire), four short lessons, staff roles, and Look, Listen, Link practice with debriefs.
+**Practice Mental Wellness-Centered Campus Response.** The original SayKventures game, first built in Gemini. It draws on psychological first aid (PFA) principles and has three scenarios (earthquake, super typhoon, campus fire), four short lessons, staff roles, and Look, Listen, Link practice with debriefs.
 
 **Play:** https://eaadionido4ai-ui.github.io/saykventures/ (once GitHub Pages is on), or open `index.html` in a browser.
 
@@ -23,7 +23,8 @@ Only these, so the game plays the same:
 
 1. All 104 em dashes were replaced: with a colon in titles and headings, and with a comma or space inside sentences. A story script pass can polish the wording later.
 2. The scenario cards now take their subtitle from after the colon, to match the new titles.
-3. The real logo artwork is switched on (`useImageFiles: true`), with paths that work on GitHub Pages.
+3. The English subtitle on the home screen and the page title now read "Practice Mental Wellness-Centered Campus Response" (it was "Campus Psychological First Aid Learning & Disaster Response Simulator").
+4. The real logo artwork is switched on (`useImageFiles: true`), with paths that work on GitHub Pages.
 
 ## Updating the game
 
